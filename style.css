@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    transition: all 0.5s ease;
+}
+
+body.celebration {
+    background: linear-gradient(135deg, #fa96d4 0%, #70c0f5 50%, #e07ef8 100%);
+    animation: party 2s infinite;
+}
+
+@keyframes party {
+    0% { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(360deg); }
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+header {
+    background: #0088cc;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.telegram-header {
+    background: #000;
+    color: #fff;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.message-block {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.sender {
+    font-weight: bold;
+    color: #0088cc;
+    margin-bottom: 5px;
+    font-size: 1.1em;
+}
+
+.message {
+    background: #f0f8ff;
+    padding: 15px;
+    border-radius: 15px;
+    margin-left: 20px;
+    border: 2px solid #e0f0ff;
+}
+
+.meme-img {
+    width: 100%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin: 10px 0;
+    border: 3px solid #0088cc;
+}
+
+#meme1 {
+    background-image: url('https://avatars.mds.yandex.net/i?id=4542ca26a0210c6962ee1381a27cd361_l-9198383-images-thumbs&n=13');
+    background-color: #ffe4e1;
+}
+
+#meme2 {
+    background-image: url('https://i.pinimg.com/originals/20/03/1e/20031e597d053e9271782ce3c0e06fc2.jpg');
+    background-color: #f0fff0;
+}
+
+#meme3 {
+    background-image: url('https://avatars.mds.yandex.net/i?id=407f1f0231df117cba48053c8a13d98e_l-5232636-images-thumbs&n=13');
+    background-color: #fffacd;
+}
+
+.official-apology {
+    background: linear-gradient(45deg, #fffacd, #e0ffff);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 15px;
+    border: 3px dashed hsl(337, 100%, 71%);
+    text-align: center;
+}
+
+.official-apology h2 {
+    color: #ff6ba9;
+    margin-bottom: 15px;
+}
+
+.signature {
+    margin-top: 20px;
+    font-style: italic;
+    color: #555;
+}
+
+.peace-btn {
+    background: linear-gradient(45deg, #ff6b6b, #ffd93d);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+.peace-btn:hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #ffd93d, #fd7cad);
+}
+
+.hidden {
+    display: none;
+}
+
+.final {
+    background: linear-gradient(45deg, #90ee90, #87cefa);
+    border-radius: 15px;
+    margin: 20px;
+}
+
+.final ul {
+    text-align: left;
+    margin: 15px 0;
+    padding-left: 20px;
+}
+
+.final li {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+}
+
+.confetti {
+    position: fixed;
+    top: -10px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    animation: fall linear forwards;
+    z-index: 1000;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Адаптивность */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 1.2em;
+    }
+    
+    .message {
+        margin-left: 10px;
+    }
+    
+    .meme-img {
+        height: 150px;
+    }
+}

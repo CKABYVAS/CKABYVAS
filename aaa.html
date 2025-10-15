@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Официальные извинения для Семы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚨 СРОЧНОЕ СООБЩЕНИЕ ДЛЯ СЕМЫ 🚨</h1>
+            <div class="telegram-header">
+                <span>МОЛЮ</span>
+            </div>
+        </header>
+
+        <div class="message-block">
+            <div class="sender">Василиса</div>
+            <div class="message">
+                <p>Сема, я осознала свою ошибку и больше так не буду!</p>
+                <div class="meme-img" id="meme1"></div>
+            </div>
+        </div>
+
+        <div class="message-block">
+            <div class="sender">Василиса</div>
+            <div class="message">
+                <p>Когда поняла, что была не права:</p>
+                <div class="meme-img" id="meme2"></div>
+            </div>
+        </div>
+
+        <div class="official-apology">
+            <h2>📜 ОФИЦИАЛЬНОЕ ИЗВИНЕНИЕ 📜</h2>
+            <p>"Приношу свои глубочайшие извинения моему лучшему другу Семе! 
+            Обещаю исправиться и впредь не вести себя так!"</p>
+            <div class="signature">
+                <p>С уважением,</p>
+                <p>Василиса </p>
+            </div>
+        </div>
+
+        <div class="message-block">
+            <div class="sender">Василиса</div>
+            <div class="message">
+                <p>Мое предложение мира:</p>
+                <div class="meme-img" id="meme3"></div>
+                <button class="peace-btn" onclick="makePeace()">Принять извинения</button>
+            </div>
+        </div>
+
+        <div id="secretMessage" class="hidden">
+            <div class="message-block final">
+                <div class="sender">Василиса</div>
+                <div class="message">
+                    <p>УРА! Ты лучший друг на свете! 🎉</p>
+                    <p>Тебе полагается:</p>
+                    <ul>
+                        <li>общение без игнора</li>
+                        <li>мит в мск</li>
+                        <li>и самая крутая подруга на свете</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>спасибо за внимание</p>
+        </footer>
+    </div>
+
+    <script>
+        function makePeace() {
+            const secret = document.getElementById('secretMessage');
+            secret.classList.remove('hidden');
+            
+            // Создаем эффект конфетти
+            const colors = ['#ff0000', '#00ff00', '#0000ff', '#ffff00', '#ff00ff'];
+            for(let i = 0; i < 100; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = Math.random() * 100 + 'vw';
+                    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => confetti.remove(), 5000);
+                }, i * 50);
+            }
+            
+            // Меняем фон на праздничный
+            document.body.classList.add('celebration');
+        }
+    </script>
+</body>
+</html>
